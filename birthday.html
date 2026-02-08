@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Sanskriti 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 420px;
+      width: 90%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      animation: pop 1s ease;
+    }
+    h1 {
+      color: #ff5e78;
+      margin: 10px 0;
+    }
+    p { font-size: 1.05em; }
+    .emoji { font-size: 2em; }
+
+    /* Slideshow */
+    .slideshow {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      margin: 20px 0;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+    .slideshow img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      position: absolute;
+      opacity: 0;
+      animation: slide 12s infinite;
+    }
+    .slideshow img:nth-child(1) { animation-delay: 0s; }
+    .slideshow img:nth-child(2) { animation-delay: 4s; }
+    .slideshow img:nth-child(3) { animation-delay: 8s; }
+
+    @keyframes slide {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* Balloons */
+    .balloon {
+      position: fixed;
+      bottom: -100px;
+      width: 40px;
+      height: 55px;
+      background: #ff5e78;
+      border-radius: 50% 50% 50% 50%;
+      animation: float 8s infinite ease-in;
+    }
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      width: 2px;
+      height: 15px;
+      background: #555;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-delay:0s"></div>
+  <div class="balloon" style="left:50%; animation-delay:2s"></div>
+  <div class="balloon" style="left:80%; animation-delay:4s"></div>
+
+  <div class="card">
+    <div class="emoji">🎂✨🎈</div>
+    <h1>Happy Birthday</h1>
+    <h1>Sanskriti 💖</h1>
+
+    <!-- Photos -->
+    <div class="slideshow">
+      <img src="C:\Users\User\Downloads\1000183491.jpg" />
+ <img src="C:\Users\User\Downloads\1000183489.jpg" />
+ <img src="C:\Users\User\Downloads\1000183490.jpg" />
+ <img src="C:\Users\User\Downloads\1000183488.jpg" />
+    </div>
+
+    <p>
+      Sanskriti jii 🌸<br />
+      Every birthday proves the world needs you ✨
+    </p>
+
+    <p style="margin-top:15px; font-style:italic;">
+      “May your smile always shine bright, your dreams find wings, and every birthday remind you how special you are today.”<br />
+      <strong>— From Manav 💖</strong>
+    </p>
+
+    <audio id="bgm" loop>
+  <source src="C:\Users\User\Downloads\samjhawan-koshalworldcom_t8aeXsFa.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('bgm').play()">
+  ▶️ Play Music
+</button>
+    <p style="font-size:0.9em;">🎶 Samjhawan – Arijit Singh</p>
+  </div>
+
+</body>
+</html>
